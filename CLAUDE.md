@@ -12,6 +12,10 @@ The repo is still the bare `create-next-app` scaffold. `app/layout.tsx` (its met
 
 Development follows Spec Driven Design: features are specified with `/spec` and then implemented with `/spec-impl`. Both skills come from [Klerith/fernando-skills](https://github.com/Klerith/fernando-skills), installed with `npx skills@latest add Klerith/fernando-skills`.
 
+## Skills
+
+Usa siempre /frontend-design para diseñar interfaces de usuario.
+
 ## Commands
 
 ```bash
@@ -42,16 +46,16 @@ No test runner or `test` script is set up yet.
 
 `resources.zip` sits untracked at the repo root and holds the UI prototype for the app in `resources/templates/`. It is a standalone `Arcade Vault.html` that runs React 18 UMD + Babel in the browser, with one JSX file per screen:
 
-| File | Screen |
-| --- | --- |
-| `biblioteca.jsx` | Library: game cards, a category filter and title search |
-| `detalle.jsx` | Game detail page with a per-game top-scores table and a "JUGAR AHORA" button |
-| `reproductor.jsx` | Player: CRT frame, a HUD (player, score, lives, level), pause/end, a game-over modal that saves the score |
-| `auth.jsx` | Sign-in / create-account tabs |
-| `salon.jsx` | Salón de la Fama (global leaderboard, with podium colors) |
-| `nav.jsx`, `app.jsx` | Top nav plus mobile drawer, and the screen switcher |
-| `data.jsx` | Mock catalog: 8 games (`id`, `title`, `short`, `long`, `cat`, `cover`, `color`, `best`, `plays`), the `CATS` list (`TODOS/ARCADE/PUZZLE/SHOOTER/VERSUS`), and `seededScores()` for fake leaderboards |
-| `styles.css` | Neon/CRT theme: color tokens (`--cyan`, `--magenta`, `--yellow`, `--green`, `--gold/silver/bronze`), fonts Press Start 2P + JetBrains Mono/Courier Prime, `av-*` classes, `cover-*` game art |
+| File                 | Screen                                                                                                                                                                                               |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `biblioteca.jsx`     | Library: game cards, a category filter and title search                                                                                                                                              |
+| `detalle.jsx`        | Game detail page with a per-game top-scores table and a "JUGAR AHORA" button                                                                                                                         |
+| `reproductor.jsx`    | Player: CRT frame, a HUD (player, score, lives, level), pause/end, a game-over modal that saves the score                                                                                            |
+| `auth.jsx`           | Sign-in / create-account tabs                                                                                                                                                                        |
+| `salon.jsx`          | Salón de la Fama (global leaderboard, with podium colors)                                                                                                                                            |
+| `nav.jsx`, `app.jsx` | Top nav plus mobile drawer, and the screen switcher                                                                                                                                                  |
+| `data.jsx`           | Mock catalog: 8 games (`id`, `title`, `short`, `long`, `cat`, `cover`, `color`, `best`, `plays`), the `CATS` list (`TODOS/ARCADE/PUZZLE/SHOOTER/VERSUS`), and `seededScores()` for fake leaderboards |
+| `styles.css`         | Neon/CRT theme: color tokens (`--cyan`, `--magenta`, `--yellow`, `--green`, `--gold/silver/bronze`), fonts Press Start 2P + JetBrains Mono/Courier Prime, `av-*` classes, `cover-*` game art         |
 
 Everything behind the prototype is mocked:
 
